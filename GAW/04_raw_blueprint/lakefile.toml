@@ -1,0 +1,7 @@
+name = "project-lean"
+version = "0.1.0"
+defaultTargets = ["V01_TriadicAxiom"]
+
+[[lean_lib]]
+name = "V01_TriadicAxiom"
+srcDir = "01_project"
