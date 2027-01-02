@@ -26,7 +26,7 @@
 )
 ```
 3. **Start First Chat:** Drag & drop **`2_PARTNERSHIP.me`** and **`6_PROJECT_CHECK_START.md`** into your AI chat (Gemini, Claude, ChatGPT, etc.).
-4. **Daily Wrap-Up & Rollback:** Run `./GAW/13_scripts/run_gaw.sh ./GAW/13_scripts/end_session.sh` at day end (`project_days/`), or restore files anytime via `python3 GAW/13_scripts/history_buffer.py --restore <file_path> 1`.
+4. **Daily Wrap-Up & Rollback:** Run `./GAW/13_scripts/run_gaw.sh ./GAW/13_scripts/end_session.sh` at day end (`project_days/`), or restore files anytime via `python3 GAW/13_scripts/history_buffer.py --restore <file_path> 1`. Or just ask your partner to give you the bash...
 
 ## Community Circle & Attribution System (`Work in Progress — Next Milestone`)
 
