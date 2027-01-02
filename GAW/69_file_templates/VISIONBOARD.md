@@ -15,3 +15,6 @@
 - **Epochen-Freeze `V1` -> `V2`:** Gruenen `V1`-Stand unter `legacy/V1_green_20270101/` einfrieren und `V04` sauber starten.
 - **Zentrierter Dissipationsmodul `1512 = 7 * 6^3` (`H = 756`, Faktor `6/7`):** Diskrete Energiekontraktion ohne Ueberschwinger.
 - **Symmetrisches Medianzentrum `5000` (`n = 4..5` Kanaele):** Automatische Einzelausreisser-Isolation.
+
+## 3. Geplante System-Erweiterungen (Merker)
+- **Cross-OS Auto-Portierung (Linux · macOS · Windows):** Eine Routine entwickeln, die aus den jeweils aktuellen GAW-Skripten mithilfe des KI-Partners automatisch passende Einstiegs- und Ablauf-Varianten fuer alle gaengigen Betriebssysteme (Linux Bash, macOS Zsh, Windows PowerShell & WSL) ableitet und sie parallel aktuell haelt.
